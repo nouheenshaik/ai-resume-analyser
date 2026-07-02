@@ -4,7 +4,7 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Claude_AI-D97706?style=flat&logo=anthropic&logoColor=white)
 
-An AI-powered resume analyser that scores your resume, identifies strengths and weaknesses, checks ATS compatibility, and gives tailored feedback — all using Claude AI.
+An AI-powered resume analyser that scores your resume, identifies strengths and weaknesses, checks ATS compatibility, and gives tailored feedback.
 
 ---
 
@@ -80,4 +80,4 @@ Open `client/index.html` in your browser.
 | POST | `/analyse-text` | Send resume as plain text JSON |
 
 ## License
-MIT © YOUR_NAME
+MIT © Nouheen Shaik
